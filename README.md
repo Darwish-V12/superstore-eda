@@ -167,7 +167,7 @@ A one-feature **Linear Regression** (from `EDA_Darwish.ipynb`) quantifies it: `M
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/<your-username>/superstore-eda.git
+git clone https://github.com/Darwish-V12/superstore-eda.git
 cd superstore-eda
 pip install -r requirements.txt
 jupyter notebook superstore_eda_with_model.ipynb
